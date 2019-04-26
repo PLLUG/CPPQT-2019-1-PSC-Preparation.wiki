@@ -1,0 +1,1 @@
+[An Introduction to the Qt Installer Framework](https://www.ics.com/blog/introduction-qt-installer-framework)
